@@ -1,0 +1,18 @@
+# dependencies
+node_modules/
+
+# build output (Vite inlines VITE_* env values into the bundle, so never commit it)
+dist/
+
+# local env files (API keys)
+.env
+.env.*
+!.env.example
+
+# logs exported from the study mode
+log_*.txt
+
+# OS / editor
+.DS_Store
+.vscode/
+.idea/

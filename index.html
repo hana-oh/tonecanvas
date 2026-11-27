@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ToneCanvas</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Noto+Serif+KR:wght@400;500;700&family=Caveat:wght@400;500;600;700&family=Nanum+Pen+Script&family=Gamja+Flower&display=swap" rel="stylesheet">
+    <style>
+      body {
+        font-family: 'Inter', sans-serif;
+        background-color: #ffffff; /* Light Mode Default */
+        color: #0f172a; /* Slate 900 */
+        overflow: hidden;
+      }
+      .font-serif-kr {
+        font-family: 'Noto Serif KR', serif;
+      }
+      .font-pencil {
+        font-family: system-ui, -apple-system, 'Segoe UI', sans-serif;
+      }
+      .font-pencil-kr {
+        font-family: system-ui, -apple-system, 'Segoe UI', sans-serif;
+      }
+      /* Custom Scrollbar */
+      ::-webkit-scrollbar {
+        width: 8px;
+        height: 8px;
+      }
+      ::-webkit-scrollbar-track {
+        background: #f1f5f9;
+      }
+      ::-webkit-scrollbar-thumb {
+        background: #cbd5e1;
+        border-radius: 4px;
+      }
+      ::-webkit-scrollbar-thumb:hover {
+        background: #94a3b8;
+      }
+      /* Highlight utilities */
+      .highlight-bg {
+        background-color: rgba(250, 204, 21, 0.3); /* Stronger Yellow for Light Mode */
+        border-radius: 2px;
+        box-shadow: 0 0 0 2px rgba(250, 204, 21, 0.3);
+      }
+      .consistency-error {
+        text-decoration: underline;
+        text-decoration-style: wavy;
+        text-decoration-color: #ef4444;
+        text-decoration-thickness: 1.5px;
+      }
+      /* Editable focus */
+      [contenteditable]:focus {
+        outline: none;
+      }
+    </style>
+  <script type="importmap">
+{
+  "imports": {
+    "recharts": "https://esm.sh/recharts@^3.7.0",
+    "framer-motion": "https://esm.sh/framer-motion@^12.29.2",
+    "@google/genai": "https://esm.sh/@google/genai@^1.39.0",
+    "lucide-react": "https://esm.sh/lucide-react@^0.563.0",
+    "react-dom/": "https://esm.sh/react-dom@^19.2.4/",
+    "react/": "https://esm.sh/react@^19.2.4/",
+    "react": "https://esm.sh/react@^19.2.4",
+    "zustand": "https://esm.sh/zustand@^5.0.11",
+    "zustand/": "https://esm.sh/zustand@^5.0.11/"
+  }
+}
+</script>
+<link rel="stylesheet" href="/index.css">
+<link rel="stylesheet" href="/styles/paper-texture.css">
+</head>
+  <body>
+    <div id="root"></div>
+  <script type="module" src="/index.tsx"></script>
+</body>
+</html>

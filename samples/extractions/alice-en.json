@@ -1,0 +1,1829 @@
+{
+  "extraction": {
+    "sampleId": "alice-ch7-en",
+    "blocks": [
+      {
+        "type": "narration",
+        "speaker": "narrator",
+        "text": "Chapter VII: A Mad Tea-Party",
+        "tone": {
+          "directness": 0.5,
+          "warmth": 0.45,
+          "humor": 0.25,
+          "politeness": 0.5,
+          "formality": 0.55,
+          "certainty": 0.65,
+          "complexity": 0.45,
+          "intensity": 0.3
+        },
+        "toneReasoning": "",
+        "perspective": null,
+        "suggestedToneChip": {
+          "id": "tc-narr-calm",
+          "name": "Calm Scene Description"
+        }
+      },
+      {
+        "type": "dialogue",
+        "speaker": "march_hare",
+        "text": "\"No room! No room!\"",
+        "tone": {
+          "directness": 0.85,
+          "warmth": 0.2,
+          "humor": 0.3,
+          "politeness": 0.15,
+          "formality": 0.25,
+          "certainty": 0.9,
+          "complexity": 0.2,
+          "intensity": 0.75
+        },
+        "toneReasoning": "",
+        "perspective": "omniscient_author",
+        "suggestedToneChip": {
+          "id": "tc-hare-snark",
+          "name": "Snarky Retort"
+        }
+      },
+      {
+        "type": "narration",
+        "speaker": "narrator",
+        "text": "they cried out when they saw the girl coming.",
+        "tone": {
+          "directness": 0.5,
+          "warmth": 0.45,
+          "humor": 0.25,
+          "politeness": 0.5,
+          "formality": 0.55,
+          "certainty": 0.65,
+          "complexity": 0.45,
+          "intensity": 0.3
+        },
+        "toneReasoning": "",
+        "perspective": null,
+        "suggestedToneChip": {
+          "id": "tc-narr-calm",
+          "name": "Calm Scene Description"
+        }
+      },
+      {
+        "type": "dialogue",
+        "speaker": "alice",
+        "text": "\"There's PLENTY of room!\"",
+        "tone": {
+          "directness": 0.8,
+          "warmth": 0.3,
+          "humor": 0.1,
+          "politeness": 0.25,
+          "formality": 0.3,
+          "certainty": 0.85,
+          "complexity": 0.2,
+          "intensity": 0.7
+        },
+        "toneReasoning": "",
+        "perspective": "omniscient_author",
+        "suggestedToneChip": {
+          "id": "tc-alice-protest",
+          "name": "Irritated Protest"
+        }
+      },
+      {
+        "type": "narration",
+        "speaker": "narrator",
+        "text": "said Alice indignantly, and she sat down in a large arm-chair at one end of the table.",
+        "tone": {
+          "directness": 0.5,
+          "warmth": 0.45,
+          "humor": 0.25,
+          "politeness": 0.5,
+          "formality": 0.55,
+          "certainty": 0.65,
+          "complexity": 0.45,
+          "intensity": 0.3
+        },
+        "toneReasoning": "",
+        "perspective": null,
+        "suggestedToneChip": {
+          "id": "tc-narr-calm",
+          "name": "Calm Scene Description"
+        }
+      },
+      {
+        "type": "dialogue",
+        "speaker": "march_hare",
+        "text": "\"Have some wine,\"",
+        "tone": {
+          "directness": 0.85,
+          "warmth": 0.2,
+          "humor": 0.3,
+          "politeness": 0.15,
+          "formality": 0.25,
+          "certainty": 0.9,
+          "complexity": 0.2,
+          "intensity": 0.5
+        },
+        "toneReasoning": "",
+        "perspective": "omniscient_author",
+        "suggestedToneChip": {
+          "id": "tc-hare-snark",
+          "name": "Snarky Retort"
+        }
+      },
+      {
+        "type": "narration",
+        "speaker": "narrator",
+        "text": "the March Hare said in an encouraging tone.",
+        "tone": {
+          "directness": 0.5,
+          "warmth": 0.45,
+          "humor": 0.25,
+          "politeness": 0.5,
+          "formality": 0.55,
+          "certainty": 0.65,
+          "complexity": 0.45,
+          "intensity": 0.3
+        },
+        "toneReasoning": "",
+        "perspective": null,
+        "suggestedToneChip": {
+          "id": "tc-narr-calm",
+          "name": "Calm Scene Description"
+        }
+      },
+      {
+        "type": "narration",
+        "speaker": "narrator",
+        "text": "The girl looked all round the table, but there was nothing on it but tea.",
+        "tone": {
+          "directness": 0.5,
+          "warmth": 0.45,
+          "humor": 0.25,
+          "politeness": 0.5,
+          "formality": 0.55,
+          "certainty": 0.65,
+          "complexity": 0.45,
+          "intensity": 0.3
+        },
+        "toneReasoning": "",
+        "perspective": null,
+        "suggestedToneChip": {
+          "id": "tc-narr-calm",
+          "name": "Calm Scene Description"
+        }
+      },
+      {
+        "type": "dialogue",
+        "speaker": "alice",
+        "text": "\"I don't see any wine,\"",
+        "tone": {
+          "directness": 0.68,
+          "warmth": 0.55,
+          "humor": 0.18,
+          "politeness": 0.45,
+          "formality": 0.35,
+          "certainty": 0.45,
+          "complexity": 0.35,
+          "intensity": 0.4
+        },
+        "toneReasoning": "",
+        "perspective": "omniscient_author",
+        "suggestedToneChip": {
+          "id": "tc-alice-curious",
+          "name": "Curious Observation"
+        }
+      },
+      {
+        "type": "narration",
+        "speaker": "narrator",
+        "text": "she remarked.",
+        "tone": {
+          "directness": 0.5,
+          "warmth": 0.45,
+          "humor": 0.25,
+          "politeness": 0.5,
+          "formality": 0.55,
+          "certainty": 0.65,
+          "complexity": 0.45,
+          "intensity": 0.3
+        },
+        "toneReasoning": "",
+        "perspective": null,
+        "suggestedToneChip": {
+          "id": "tc-narr-calm",
+          "name": "Calm Scene Description"
+        }
+      },
+      {
+        "type": "dialogue",
+        "speaker": "march_hare",
+        "text": "\"There isn't any,\"",
+        "tone": {
+          "directness": 0.85,
+          "warmth": 0.2,
+          "humor": 0.3,
+          "politeness": 0.15,
+          "formality": 0.25,
+          "certainty": 0.9,
+          "complexity": 0.2,
+          "intensity": 0.5
+        },
+        "toneReasoning": "",
+        "perspective": "omniscient_author",
+        "suggestedToneChip": {
+          "id": "tc-hare-snark",
+          "name": "Snarky Retort"
+        }
+      },
+      {
+        "type": "narration",
+        "speaker": "narrator",
+        "text": "said the March Hare.",
+        "tone": {
+          "directness": 0.5,
+          "warmth": 0.45,
+          "humor": 0.25,
+          "politeness": 0.5,
+          "formality": 0.55,
+          "certainty": 0.65,
+          "complexity": 0.45,
+          "intensity": 0.3
+        },
+        "toneReasoning": "",
+        "perspective": null,
+        "suggestedToneChip": {
+          "id": "tc-narr-calm",
+          "name": "Calm Scene Description"
+        }
+      },
+      {
+        "type": "dialogue",
+        "speaker": "alice",
+        "text": "\"Then it wasn't very civil of you to offer it,\"",
+        "tone": {
+          "directness": 0.75,
+          "warmth": 0.35,
+          "humor": 0.1,
+          "politeness": 0.4,
+          "formality": 0.4,
+          "certainty": 0.7,
+          "complexity": 0.3,
+          "intensity": 0.55
+        },
+        "toneReasoning": "",
+        "perspective": "omniscient_author",
+        "suggestedToneChip": {
+          "id": "tc-alice-assert",
+          "name": "Firm Assertion"
+        }
+      },
+      {
+        "type": "narration",
+        "speaker": "narrator",
+        "text": "said Alice angrily.",
+        "tone": {
+          "directness": 0.5,
+          "warmth": 0.45,
+          "humor": 0.25,
+          "politeness": 0.5,
+          "formality": 0.55,
+          "certainty": 0.65,
+          "complexity": 0.45,
+          "intensity": 0.3
+        },
+        "toneReasoning": "",
+        "perspective": null,
+        "suggestedToneChip": {
+          "id": "tc-narr-calm",
+          "name": "Calm Scene Description"
+        }
+      },
+      {
+        "type": "dialogue",
+        "speaker": "march_hare",
+        "text": "\"It wasn't very civil of you to sit down without being invited,\"",
+        "tone": {
+          "directness": 0.85,
+          "warmth": 0.2,
+          "humor": 0.3,
+          "politeness": 0.15,
+          "formality": 0.25,
+          "certainty": 0.9,
+          "complexity": 0.2,
+          "intensity": 0.6
+        },
+        "toneReasoning": "",
+        "perspective": "omniscient_author",
+        "suggestedToneChip": {
+          "id": "tc-hare-snark",
+          "name": "Snarky Retort"
+        }
+      },
+      {
+        "type": "narration",
+        "speaker": "narrator",
+        "text": "said the March Hare.",
+        "tone": {
+          "directness": 0.5,
+          "warmth": 0.45,
+          "humor": 0.25,
+          "politeness": 0.5,
+          "formality": 0.55,
+          "certainty": 0.65,
+          "complexity": 0.45,
+          "intensity": 0.3
+        },
+        "toneReasoning": "",
+        "perspective": null,
+        "suggestedToneChip": {
+          "id": "tc-narr-calm",
+          "name": "Calm Scene Description"
+        }
+      },
+      {
+        "type": "dialogue",
+        "speaker": "alice",
+        "text": "\"I didn't know it was YOUR table,\"",
+        "tone": {
+          "directness": 0.68,
+          "warmth": 0.55,
+          "humor": 0.18,
+          "politeness": 0.45,
+          "formality": 0.35,
+          "certainty": 0.45,
+          "complexity": 0.35,
+          "intensity": 0.4
+        },
+        "toneReasoning": "",
+        "perspective": "omniscient_author",
+        "suggestedToneChip": {
+          "id": "tc-alice-curious",
+          "name": "Curious Observation"
+        }
+      },
+      {
+        "type": "narration",
+        "speaker": "narrator",
+        "text": "said Alice;",
+        "tone": {
+          "directness": 0.5,
+          "warmth": 0.45,
+          "humor": 0.25,
+          "politeness": 0.5,
+          "formality": 0.55,
+          "certainty": 0.65,
+          "complexity": 0.45,
+          "intensity": 0.3
+        },
+        "toneReasoning": "",
+        "perspective": null,
+        "suggestedToneChip": {
+          "id": "tc-narr-calm",
+          "name": "Calm Scene Description"
+        }
+      },
+      {
+        "type": "dialogue",
+        "speaker": "alice",
+        "text": "\"it's laid for a great many more than three.\"",
+        "tone": {
+          "directness": 0.68,
+          "warmth": 0.55,
+          "humor": 0.18,
+          "politeness": 0.45,
+          "formality": 0.35,
+          "certainty": 0.45,
+          "complexity": 0.35,
+          "intensity": 0.4
+        },
+        "toneReasoning": "",
+        "perspective": "omniscient_author",
+        "suggestedToneChip": {
+          "id": "tc-alice-curious",
+          "name": "Curious Observation"
+        }
+      },
+      {
+        "type": "dialogue",
+        "speaker": "hatter",
+        "text": "\"Your hair wants cutting,\"",
+        "tone": {
+          "directness": 0.7,
+          "warmth": 0.25,
+          "humor": 0.45,
+          "politeness": 0.2,
+          "formality": 0.3,
+          "certainty": 0.6,
+          "complexity": 0.4,
+          "intensity": 0.5
+        },
+        "toneReasoning": "",
+        "perspective": "omniscient_author",
+        "suggestedToneChip": {
+          "id": "tc-hatter-riddle",
+          "name": "Absurd Remark"
+        }
+      },
+      {
+        "type": "narration",
+        "speaker": "narrator",
+        "text": "said the Hatter. He had been looking at the child for some time with great curiosity, and this was his first speech.",
+        "tone": {
+          "directness": 0.5,
+          "warmth": 0.45,
+          "humor": 0.25,
+          "politeness": 0.5,
+          "formality": 0.55,
+          "certainty": 0.65,
+          "complexity": 0.45,
+          "intensity": 0.3
+        },
+        "toneReasoning": "",
+        "perspective": null,
+        "suggestedToneChip": {
+          "id": "tc-narr-calm",
+          "name": "Calm Scene Description"
+        }
+      },
+      {
+        "type": "dialogue",
+        "speaker": "alice",
+        "text": "\"You should learn not to make personal remarks,\"",
+        "tone": {
+          "directness": 0.75,
+          "warmth": 0.35,
+          "humor": 0.1,
+          "politeness": 0.4,
+          "formality": 0.4,
+          "certainty": 0.7,
+          "complexity": 0.3,
+          "intensity": 0.55
+        },
+        "toneReasoning": "",
+        "perspective": "omniscient_author",
+        "suggestedToneChip": {
+          "id": "tc-alice-assert",
+          "name": "Firm Assertion"
+        }
+      },
+      {
+        "type": "narration",
+        "speaker": "narrator",
+        "text": "the child said with some severity;",
+        "tone": {
+          "directness": 0.5,
+          "warmth": 0.45,
+          "humor": 0.25,
+          "politeness": 0.5,
+          "formality": 0.55,
+          "certainty": 0.65,
+          "complexity": 0.45,
+          "intensity": 0.3
+        },
+        "toneReasoning": "",
+        "perspective": null,
+        "suggestedToneChip": {
+          "id": "tc-narr-calm",
+          "name": "Calm Scene Description"
+        }
+      },
+      {
+        "type": "dialogue",
+        "speaker": "alice",
+        "text": "\"it's very rude.\"",
+        "tone": {
+          "directness": 0.75,
+          "warmth": 0.35,
+          "humor": 0.1,
+          "politeness": 0.4,
+          "formality": 0.4,
+          "certainty": 0.7,
+          "complexity": 0.3,
+          "intensity": 0.55
+        },
+        "toneReasoning": "",
+        "perspective": "omniscient_author",
+        "suggestedToneChip": {
+          "id": "tc-alice-assert",
+          "name": "Firm Assertion"
+        }
+      },
+      {
+        "type": "narration",
+        "speaker": "narrator",
+        "text": "The Hatter opened his eyes very wide on hearing this; but all he said was,",
+        "tone": {
+          "directness": 0.5,
+          "warmth": 0.45,
+          "humor": 0.25,
+          "politeness": 0.5,
+          "formality": 0.55,
+          "certainty": 0.65,
+          "complexity": 0.45,
+          "intensity": 0.3
+        },
+        "toneReasoning": "",
+        "perspective": null,
+        "suggestedToneChip": {
+          "id": "tc-narr-calm",
+          "name": "Calm Scene Description"
+        }
+      },
+      {
+        "type": "dialogue",
+        "speaker": "hatter",
+        "text": "\"Why is a raven like a writing-desk?\"",
+        "tone": {
+          "directness": 0.7,
+          "warmth": 0.25,
+          "humor": 0.45,
+          "politeness": 0.2,
+          "formality": 0.3,
+          "certainty": 0.6,
+          "complexity": 0.4,
+          "intensity": 0.5
+        },
+        "toneReasoning": "",
+        "perspective": "omniscient_author",
+        "suggestedToneChip": {
+          "id": "tc-hatter-riddle",
+          "name": "Absurd Remark"
+        }
+      },
+      {
+        "type": "thought",
+        "speaker": "alice",
+        "text": "'Come, we shall have some fun now!' thought Alice. 'I'm glad they've begun asking riddles.—I believe I can guess that,'",
+        "tone": {
+          "directness": 0.68,
+          "warmth": 0.55,
+          "humor": 0.18,
+          "politeness": 0.45,
+          "formality": 0.35,
+          "certainty": 0.45,
+          "complexity": 0.35,
+          "intensity": 0.4
+        },
+        "toneReasoning": "",
+        "perspective": "omniscient_author",
+        "suggestedToneChip": {
+          "id": "tc-alice-curious",
+          "name": "Curious Observation"
+        }
+      },
+      {
+        "type": "narration",
+        "speaker": "narrator",
+        "text": "she added aloud.",
+        "tone": {
+          "directness": 0.5,
+          "warmth": 0.45,
+          "humor": 0.25,
+          "politeness": 0.5,
+          "formality": 0.55,
+          "certainty": 0.65,
+          "complexity": 0.45,
+          "intensity": 0.3
+        },
+        "toneReasoning": "",
+        "perspective": null,
+        "suggestedToneChip": {
+          "id": "tc-narr-calm",
+          "name": "Calm Scene Description"
+        }
+      },
+      {
+        "type": "dialogue",
+        "speaker": "march_hare",
+        "text": "\"Do you mean that you think you can find out the answer to it?\"",
+        "tone": {
+          "directness": 0.85,
+          "warmth": 0.2,
+          "humor": 0.3,
+          "politeness": 0.15,
+          "formality": 0.25,
+          "certainty": 0.9,
+          "complexity": 0.2,
+          "intensity": 0.5
+        },
+        "toneReasoning": "",
+        "perspective": "omniscient_author",
+        "suggestedToneChip": {
+          "id": "tc-hare-snark",
+          "name": "Snarky Retort"
+        }
+      },
+      {
+        "type": "narration",
+        "speaker": "narrator",
+        "text": "said the March Hare.",
+        "tone": {
+          "directness": 0.5,
+          "warmth": 0.45,
+          "humor": 0.25,
+          "politeness": 0.5,
+          "formality": 0.55,
+          "certainty": 0.65,
+          "complexity": 0.45,
+          "intensity": 0.3
+        },
+        "toneReasoning": "",
+        "perspective": null,
+        "suggestedToneChip": {
+          "id": "tc-narr-calm",
+          "name": "Calm Scene Description"
+        }
+      },
+      {
+        "type": "dialogue",
+        "speaker": "alice",
+        "text": "\"Exactly so,\"",
+        "tone": {
+          "directness": 0.75,
+          "warmth": 0.35,
+          "humor": 0.1,
+          "politeness": 0.4,
+          "formality": 0.4,
+          "certainty": 0.7,
+          "complexity": 0.3,
+          "intensity": 0.55
+        },
+        "toneReasoning": "",
+        "perspective": "omniscient_author",
+        "suggestedToneChip": {
+          "id": "tc-alice-assert",
+          "name": "Firm Assertion"
+        }
+      },
+      {
+        "type": "narration",
+        "speaker": "narrator",
+        "text": "said Alice.",
+        "tone": {
+          "directness": 0.5,
+          "warmth": 0.45,
+          "humor": 0.25,
+          "politeness": 0.5,
+          "formality": 0.55,
+          "certainty": 0.65,
+          "complexity": 0.45,
+          "intensity": 0.3
+        },
+        "toneReasoning": "",
+        "perspective": null,
+        "suggestedToneChip": {
+          "id": "tc-narr-calm",
+          "name": "Calm Scene Description"
+        }
+      },
+      {
+        "type": "dialogue",
+        "speaker": "march_hare",
+        "text": "\"Then you should say what you mean,\"",
+        "tone": {
+          "directness": 0.85,
+          "warmth": 0.2,
+          "humor": 0.3,
+          "politeness": 0.15,
+          "formality": 0.25,
+          "certainty": 0.9,
+          "complexity": 0.2,
+          "intensity": 0.6
+        },
+        "toneReasoning": "",
+        "perspective": "omniscient_author",
+        "suggestedToneChip": {
+          "id": "tc-hare-snark",
+          "name": "Snarky Retort"
+        }
+      },
+      {
+        "type": "narration",
+        "speaker": "narrator",
+        "text": "the March Hare went on.",
+        "tone": {
+          "directness": 0.5,
+          "warmth": 0.45,
+          "humor": 0.25,
+          "politeness": 0.5,
+          "formality": 0.55,
+          "certainty": 0.65,
+          "complexity": 0.45,
+          "intensity": 0.3
+        },
+        "toneReasoning": "",
+        "perspective": null,
+        "suggestedToneChip": {
+          "id": "tc-narr-calm",
+          "name": "Calm Scene Description"
+        }
+      },
+      {
+        "type": "dialogue",
+        "speaker": "alice",
+        "text": "\"I do,\"",
+        "tone": {
+          "directness": 0.68,
+          "warmth": 0.55,
+          "humor": 0.18,
+          "politeness": 0.45,
+          "formality": 0.35,
+          "certainty": 0.45,
+          "complexity": 0.35,
+          "intensity": 0.4
+        },
+        "toneReasoning": "",
+        "perspective": "omniscient_author",
+        "suggestedToneChip": {
+          "id": "tc-alice-curious",
+          "name": "Curious Observation"
+        }
+      },
+      {
+        "type": "narration",
+        "speaker": "narrator",
+        "text": "Alice hastily replied;",
+        "tone": {
+          "directness": 0.5,
+          "warmth": 0.45,
+          "humor": 0.25,
+          "politeness": 0.5,
+          "formality": 0.55,
+          "certainty": 0.65,
+          "complexity": 0.45,
+          "intensity": 0.3
+        },
+        "toneReasoning": "",
+        "perspective": null,
+        "suggestedToneChip": {
+          "id": "tc-narr-calm",
+          "name": "Calm Scene Description"
+        }
+      },
+      {
+        "type": "dialogue",
+        "speaker": "alice",
+        "text": "\"at least—at least I mean what I say—that's the same thing, you know.\"",
+        "tone": {
+          "directness": 0.68,
+          "warmth": 0.55,
+          "humor": 0.18,
+          "politeness": 0.45,
+          "formality": 0.35,
+          "certainty": 0.45,
+          "complexity": 0.35,
+          "intensity": 0.4
+        },
+        "toneReasoning": "",
+        "perspective": "omniscient_author",
+        "suggestedToneChip": {
+          "id": "tc-alice-curious",
+          "name": "Curious Observation"
+        }
+      },
+      {
+        "type": "dialogue",
+        "speaker": "hatter",
+        "text": "\"Not the same thing a bit!\"",
+        "tone": {
+          "directness": 0.7,
+          "warmth": 0.25,
+          "humor": 0.45,
+          "politeness": 0.2,
+          "formality": 0.3,
+          "certainty": 0.6,
+          "complexity": 0.4,
+          "intensity": 0.5
+        },
+        "toneReasoning": "",
+        "perspective": "omniscient_author",
+        "suggestedToneChip": {
+          "id": "tc-hatter-riddle",
+          "name": "Absurd Remark"
+        }
+      },
+      {
+        "type": "narration",
+        "speaker": "narrator",
+        "text": "said the Hatter.",
+        "tone": {
+          "directness": 0.5,
+          "warmth": 0.45,
+          "humor": 0.25,
+          "politeness": 0.5,
+          "formality": 0.55,
+          "certainty": 0.65,
+          "complexity": 0.45,
+          "intensity": 0.3
+        },
+        "toneReasoning": "",
+        "perspective": null,
+        "suggestedToneChip": {
+          "id": "tc-narr-calm",
+          "name": "Calm Scene Description"
+        }
+      },
+      {
+        "type": "dialogue",
+        "speaker": "hatter",
+        "text": "\"You might just as well say that 'I see what I eat' is the same thing as 'I eat what I see'!\"",
+        "tone": {
+          "directness": 0.7,
+          "warmth": 0.25,
+          "humor": 0.45,
+          "politeness": 0.2,
+          "formality": 0.3,
+          "certainty": 0.6,
+          "complexity": 0.4,
+          "intensity": 0.5
+        },
+        "toneReasoning": "",
+        "perspective": "omniscient_author",
+        "suggestedToneChip": {
+          "id": "tc-hatter-riddle",
+          "name": "Absurd Remark"
+        }
+      },
+      {
+        "type": "dialogue",
+        "speaker": "march_hare",
+        "text": "\"You might just as well say,\"",
+        "tone": {
+          "directness": 0.85,
+          "warmth": 0.2,
+          "humor": 0.3,
+          "politeness": 0.15,
+          "formality": 0.25,
+          "certainty": 0.9,
+          "complexity": 0.2,
+          "intensity": 0.5
+        },
+        "toneReasoning": "",
+        "perspective": "omniscient_author",
+        "suggestedToneChip": {
+          "id": "tc-hare-snark",
+          "name": "Snarky Retort"
+        }
+      },
+      {
+        "type": "narration",
+        "speaker": "narrator",
+        "text": "added the March Hare,",
+        "tone": {
+          "directness": 0.5,
+          "warmth": 0.45,
+          "humor": 0.25,
+          "politeness": 0.5,
+          "formality": 0.55,
+          "certainty": 0.65,
+          "complexity": 0.45,
+          "intensity": 0.3
+        },
+        "toneReasoning": "",
+        "perspective": null,
+        "suggestedToneChip": {
+          "id": "tc-narr-calm",
+          "name": "Calm Scene Description"
+        }
+      },
+      {
+        "type": "dialogue",
+        "speaker": "march_hare",
+        "text": "\"that 'I like what I get' is the same thing as 'I get what I like'!\"",
+        "tone": {
+          "directness": 0.85,
+          "warmth": 0.2,
+          "humor": 0.3,
+          "politeness": 0.15,
+          "formality": 0.25,
+          "certainty": 0.9,
+          "complexity": 0.2,
+          "intensity": 0.5
+        },
+        "toneReasoning": "",
+        "perspective": "omniscient_author",
+        "suggestedToneChip": {
+          "id": "tc-hare-snark",
+          "name": "Snarky Retort"
+        }
+      },
+      {
+        "type": "dialogue",
+        "speaker": "dormouse",
+        "text": "\"You might just as well say,\"",
+        "tone": {
+          "directness": 0.4,
+          "warmth": 0.5,
+          "humor": 0.2,
+          "politeness": 0.35,
+          "formality": 0.25,
+          "certainty": 0.3,
+          "complexity": 0.25,
+          "intensity": 0.25
+        },
+        "toneReasoning": "",
+        "perspective": "omniscient_author",
+        "suggestedToneChip": {
+          "id": "tc-dormouse-drowsy",
+          "name": "Drowsy Mumble"
+        }
+      },
+      {
+        "type": "narration",
+        "speaker": "narrator",
+        "text": "added the Dormouse, who seemed to be talking in his sleep,",
+        "tone": {
+          "directness": 0.5,
+          "warmth": 0.45,
+          "humor": 0.25,
+          "politeness": 0.5,
+          "formality": 0.55,
+          "certainty": 0.65,
+          "complexity": 0.45,
+          "intensity": 0.3
+        },
+        "toneReasoning": "",
+        "perspective": null,
+        "suggestedToneChip": {
+          "id": "tc-narr-calm",
+          "name": "Calm Scene Description"
+        }
+      },
+      {
+        "type": "dialogue",
+        "speaker": "dormouse",
+        "text": "\"that 'I breathe when I sleep' is the same thing as 'I sleep when I breathe'!\"",
+        "tone": {
+          "directness": 0.4,
+          "warmth": 0.5,
+          "humor": 0.2,
+          "politeness": 0.35,
+          "formality": 0.25,
+          "certainty": 0.3,
+          "complexity": 0.25,
+          "intensity": 0.25
+        },
+        "toneReasoning": "",
+        "perspective": "omniscient_author",
+        "suggestedToneChip": {
+          "id": "tc-dormouse-drowsy",
+          "name": "Drowsy Mumble"
+        }
+      },
+      {
+        "type": "dialogue",
+        "speaker": "hatter",
+        "text": "\"It IS the same thing with you,\"",
+        "tone": {
+          "directness": 0.7,
+          "warmth": 0.25,
+          "humor": 0.45,
+          "politeness": 0.2,
+          "formality": 0.3,
+          "certainty": 0.6,
+          "complexity": 0.4,
+          "intensity": 0.5
+        },
+        "toneReasoning": "",
+        "perspective": "omniscient_author",
+        "suggestedToneChip": {
+          "id": "tc-hatter-riddle",
+          "name": "Absurd Remark"
+        }
+      },
+      {
+        "type": "narration",
+        "speaker": "narrator",
+        "text": "said the Hatter, and here the conversation dropped, and the party sat silent for a minute, while the young visitor thought over all she could remember about ravens and writing-desks, which wasn't much.",
+        "tone": {
+          "directness": 0.5,
+          "warmth": 0.45,
+          "humor": 0.25,
+          "politeness": 0.5,
+          "formality": 0.55,
+          "certainty": 0.65,
+          "complexity": 0.45,
+          "intensity": 0.3
+        },
+        "toneReasoning": "",
+        "perspective": null,
+        "suggestedToneChip": {
+          "id": "tc-narr-calm",
+          "name": "Calm Scene Description"
+        }
+      },
+      {
+        "type": "narration",
+        "speaker": "narrator",
+        "text": "The Hatter was the first to break the silence.",
+        "tone": {
+          "directness": 0.5,
+          "warmth": 0.45,
+          "humor": 0.25,
+          "politeness": 0.5,
+          "formality": 0.55,
+          "certainty": 0.65,
+          "complexity": 0.45,
+          "intensity": 0.3
+        },
+        "toneReasoning": "",
+        "perspective": null,
+        "suggestedToneChip": {
+          "id": "tc-narr-calm",
+          "name": "Calm Scene Description"
+        }
+      },
+      {
+        "type": "dialogue",
+        "speaker": "hatter",
+        "text": "\"What day of the month is it?\"",
+        "tone": {
+          "directness": 0.7,
+          "warmth": 0.25,
+          "humor": 0.45,
+          "politeness": 0.2,
+          "formality": 0.3,
+          "certainty": 0.6,
+          "complexity": 0.4,
+          "intensity": 0.5
+        },
+        "toneReasoning": "",
+        "perspective": "omniscient_author",
+        "suggestedToneChip": {
+          "id": "tc-hatter-time",
+          "name": "Time Talk"
+        }
+      },
+      {
+        "type": "narration",
+        "speaker": "narrator",
+        "text": "he said, turning to Alice: he had taken his watch out of his pocket, and was looking at it uneasily, shaking it every now and then, and holding it to his ear.",
+        "tone": {
+          "directness": 0.5,
+          "warmth": 0.45,
+          "humor": 0.25,
+          "politeness": 0.5,
+          "formality": 0.55,
+          "certainty": 0.65,
+          "complexity": 0.45,
+          "intensity": 0.3
+        },
+        "toneReasoning": "",
+        "perspective": null,
+        "suggestedToneChip": {
+          "id": "tc-narr-calm",
+          "name": "Calm Scene Description"
+        }
+      },
+      {
+        "type": "narration",
+        "speaker": "narrator",
+        "text": "The girl considered a little, and then said",
+        "tone": {
+          "directness": 0.5,
+          "warmth": 0.45,
+          "humor": 0.25,
+          "politeness": 0.5,
+          "formality": 0.55,
+          "certainty": 0.65,
+          "complexity": 0.45,
+          "intensity": 0.3
+        },
+        "toneReasoning": "",
+        "perspective": null,
+        "suggestedToneChip": {
+          "id": "tc-narr-calm",
+          "name": "Calm Scene Description"
+        }
+      },
+      {
+        "type": "dialogue",
+        "speaker": "alice",
+        "text": "\"The fourth.\"",
+        "tone": {
+          "directness": 0.68,
+          "warmth": 0.55,
+          "humor": 0.18,
+          "politeness": 0.45,
+          "formality": 0.35,
+          "certainty": 0.45,
+          "complexity": 0.35,
+          "intensity": 0.4
+        },
+        "toneReasoning": "",
+        "perspective": "omniscient_author",
+        "suggestedToneChip": {
+          "id": "tc-alice-curious",
+          "name": "Curious Observation"
+        }
+      }
+    ],
+    "characters": [
+      {
+        "id": "alice",
+        "name": "Alice",
+        "gender": "female",
+        "age": "young girl (about 7-10)",
+        "pronouns": {
+          "firstPerson": [
+            "I"
+          ],
+          "secondPerson": [
+            "you"
+          ]
+        },
+        "sentenceEndings": [],
+        "description": "A curious and polite Victorian-era English girl. She maintains proper manners but can be assertive when challenged.",
+        "addressingOthers": {
+          "Hatter": "informal",
+          "March Hare": "informal"
+        },
+        "defaultTone": {
+          "directness": 0.7,
+          "warmth": 0.55,
+          "humor": 0.2,
+          "politeness": 0.45,
+          "formality": 0.35,
+          "certainty": 0.5,
+          "complexity": 0.35,
+          "intensity": 0.45
+        },
+        "emoji": "👧"
+      },
+      {
+        "id": "hatter",
+        "name": "Hatter",
+        "gender": "male",
+        "age": "adult",
+        "pronouns": {
+          "firstPerson": [
+            "I"
+          ],
+          "secondPerson": [
+            "you"
+          ]
+        },
+        "sentenceEndings": [],
+        "description": "An eccentric host of the mad tea-party who loves riddles. Trapped at perpetual 6 o'clock after quarreling with Time.",
+        "addressingOthers": {
+          "Alice": "informal"
+        },
+        "defaultTone": {
+          "directness": 0.7,
+          "warmth": 0.25,
+          "humor": 0.45,
+          "politeness": 0.2,
+          "formality": 0.3,
+          "certainty": 0.6,
+          "complexity": 0.4,
+          "intensity": 0.5
+        },
+        "emoji": "🎩"
+      },
+      {
+        "id": "march_hare",
+        "name": "March Hare",
+        "gender": "male",
+        "age": "adult",
+        "pronouns": {
+          "firstPerson": [
+            "I"
+          ],
+          "secondPerson": [
+            "you"
+          ]
+        },
+        "sentenceEndings": [],
+        "description": "A participant in the mad tea-party. Equally mad as the Hatter, he engages in nonsensical arguments.",
+        "addressingOthers": {
+          "Alice": "informal"
+        },
+        "defaultTone": {
+          "directness": 0.85,
+          "warmth": 0.2,
+          "humor": 0.3,
+          "politeness": 0.15,
+          "formality": 0.25,
+          "certainty": 0.9,
+          "complexity": 0.2,
+          "intensity": 0.6
+        },
+        "emoji": "🐰"
+      },
+      {
+        "id": "dormouse",
+        "name": "Dormouse",
+        "gender": "male",
+        "age": "adult",
+        "pronouns": {
+          "firstPerson": [
+            "I"
+          ],
+          "secondPerson": [
+            "you"
+          ]
+        },
+        "sentenceEndings": [],
+        "description": "Always sleepy and drowsy. Used as a cushion at the tea-party, occasionally joins conversation while half-asleep.",
+        "addressingOthers": {},
+        "defaultTone": {
+          "directness": 0.4,
+          "warmth": 0.5,
+          "humor": 0.2,
+          "politeness": 0.35,
+          "formality": 0.25,
+          "certainty": 0.3,
+          "complexity": 0.25,
+          "intensity": 0.25
+        },
+        "emoji": "🐭"
+      },
+      {
+        "id": "narrator",
+        "name": "Narrator",
+        "gender": "none",
+        "age": "N/A",
+        "pronouns": {},
+        "sentenceEndings": [],
+        "description": "Third-person omniscient narrator with an objective, literary style.",
+        "addressingOthers": {},
+        "defaultTone": {
+          "directness": 0.5,
+          "warmth": 0.45,
+          "humor": 0.25,
+          "politeness": 0.5,
+          "formality": 0.55,
+          "certainty": 0.65,
+          "complexity": 0.45,
+          "intensity": 0.3
+        },
+        "emoji": "📖"
+      }
+    ],
+    "timestamp": 1773754833337,
+    "promptVersion": 9,
+    "glossaryTerms": [
+      {
+        "term": "Alice",
+        "variants": [],
+        "characterId": "alice",
+        "category": "character_name"
+      },
+      {
+        "term": "Hatter",
+        "variants": [],
+        "characterId": "hatter",
+        "category": "character_name"
+      },
+      {
+        "term": "March Hare",
+        "variants": [],
+        "characterId": "march_hare",
+        "category": "character_name"
+      },
+      {
+        "term": "Dormouse",
+        "variants": [],
+        "characterId": "dormouse",
+        "category": "character_name"
+      }
+    ],
+    "styleNotes": {
+      "narratorStyle": "Light and concise third-person past tense narration. Describes character actions and emotions objectively without judgment.",
+      "vocabularyNotes": "Victorian English vocabulary with whimsical, fairy-tale tone.",
+      "registerRules": "Alice speaks politely but assertively. The Hatter and March Hare speak rudely and nonsensically. The Dormouse mumbles sleepily."
+    },
+    "relationships": [
+      {
+        "source": "alice",
+        "target": "march_hare",
+        "label": "conflict"
+      },
+      {
+        "source": "alice",
+        "target": "hatter",
+        "label": "curiosity/confusion"
+      },
+      {
+        "source": "march_hare",
+        "target": "hatter",
+        "label": "companions"
+      },
+      {
+        "source": "hatter",
+        "target": "dormouse",
+        "label": "companion (used as cushion)"
+      }
+    ],
+    "tonePreview": {
+      "anchorText": "You should learn not to make personal remarks.",
+      "speaker": "alice",
+      "speakerName": "Alice",
+      "sourceTone": {
+        "directness": 0.75,
+        "warmth": 0.35,
+        "humor": 0.1,
+        "politeness": 0.4,
+        "formality": 0.4,
+        "certainty": 0.7,
+        "complexity": 0.3,
+        "intensity": 0.55
+      },
+      "contextBefore": [
+        "\"You need to cut your hair.\""
+      ],
+      "contextAfter": [],
+      "exemplars": {
+        "directness": [
+          "I wonder if perhaps... well, some people might find personal remarks a bit uncomfortable,",
+          "It might be better not to make personal remarks like that,",
+          "You shouldn't make personal remarks,",
+          "You should learn not to make personal remarks.",
+          "Don't make personal remarks."
+        ],
+        "politeness": [
+          "Cut it out with the personal remarks.",
+          "Stop making personal remarks,",
+          "You should learn not to make personal remarks.",
+          "I'd appreciate if you didn't make personal remarks,",
+          "I must kindly ask you not to make personal remarks,"
+        ],
+        "formality": [
+          "Don't go making personal remarks like that,",
+          "You shouldn't make personal remarks,",
+          "You should learn not to make personal remarks.",
+          "You ought not to make personal remarks,",
+          "One ought to refrain from making personal remarks,"
+        ],
+        "warmth": [
+          "You need to learn not to make personal remarks,",
+          "You should learn not to make personal remarks.",
+          "You should learn not to make personal remarks, you know,",
+          "You really should learn not to make personal remarks,",
+          "You should learn not to make personal remarks, dear,"
+        ],
+        "humor": [
+          "You should learn not to make personal remarks.",
+          "You should learn not to make personal remarks.",
+          "You should learn not to make personal remarks—they're rude, you know,",
+          "You should learn not to make personal remarks, unless rudeness is your specialty,",
+          "Oh, are we doing personal remarks now? How delightfully rude of you!"
+        ],
+        "intensity": [
+          "You should probably not make personal remarks,",
+          "You should learn not to make personal remarks.",
+          "You should learn not to make personal remarks.",
+          "You really should learn not to make personal remarks,",
+          "You MUST learn not to make personal remarks—"
+        ],
+        "certainty": [
+          "Maybe... personal remarks might be a bit uncomfortable?",
+          "I believe you shouldn't make personal remarks,",
+          "You probably shouldn't make personal remarks,",
+          "You should learn not to make personal remarks.",
+          "You absolutely must not make personal remarks."
+        ]
+      }
+    }
+  },
+  "consistencyLayers": [
+    {
+      "id": "cl-ch7-alice",
+      "type": "character",
+      "name": "Alice",
+      "emoji": "👧",
+      "enabled": true,
+      "textVisible": true,
+      "colorVisible": true,
+      "locked": false,
+      "collapsed": false,
+      "sortOrder": 0,
+      "defaultPrompt": {
+        "systemInstruction": "Alice is a curious and polite Victorian-era English girl. She maintains proper manners but can be assertive when challenged. She tries to respond logically to absurd situations while staying dignified.",
+        "examples": [],
+        "enabled": true,
+        "priority": 5
+      },
+      "toneChips": [
+        {
+          "id": "tc-alice-curious",
+          "name": "Curious Observation",
+          "toneValues": {
+            "directness": 0.68,
+            "warmth": 0.55,
+            "humor": 0.18,
+            "politeness": 0.45,
+            "formality": 0.35,
+            "certainty": 0.45,
+            "complexity": 0.35,
+            "intensity": 0.4
+          },
+          "description": "Questioning or remarking on odd situations with genuine curiosity.",
+          "color": "",
+          "brushPrompt": {
+            "systemInstruction": "",
+            "examples": [],
+            "enabled": false,
+            "priority": 5
+          }
+        },
+        {
+          "id": "tc-alice-assert",
+          "name": "Firm Assertion",
+          "toneValues": {
+            "directness": 0.75,
+            "warmth": 0.35,
+            "humor": 0.1,
+            "politeness": 0.4,
+            "formality": 0.4,
+            "certainty": 0.7,
+            "complexity": 0.3,
+            "intensity": 0.55
+          },
+          "description": "Stating her opinion clearly when correcting or disagreeing.",
+          "color": "",
+          "brushPrompt": {
+            "systemInstruction": "",
+            "examples": [],
+            "enabled": false,
+            "priority": 5
+          }
+        },
+        {
+          "id": "tc-alice-protest",
+          "name": "Irritated Protest",
+          "toneValues": {
+            "directness": 0.8,
+            "warmth": 0.3,
+            "humor": 0.1,
+            "politeness": 0.25,
+            "formality": 0.3,
+            "certainty": 0.85,
+            "complexity": 0.2,
+            "intensity": 0.7
+          },
+          "description": "Frustrated or annoyed response when things are unfair.",
+          "color": "",
+          "brushPrompt": {
+            "systemInstruction": "",
+            "examples": [],
+            "enabled": false,
+            "priority": 5
+          }
+        }
+      ],
+      "stencilTerms": [
+        {
+          "id": "st-alice",
+          "primaryTerm": "Alice",
+          "variants": [
+            {
+              "text": "the girl",
+              "language": "en",
+              "isPreferred": false
+            },
+            {
+              "text": "the child",
+              "language": "en",
+              "isPreferred": false
+            },
+            {
+              "text": "the young visitor",
+              "language": "en",
+              "isPreferred": false
+            }
+          ],
+          "shape": "heart",
+          "shapeColor": "#db2777",
+          "termPrompt": {
+            "systemInstruction": "Use 'Alice' consistently. Do not substitute with 'the girl', 'the child', 'the young visitor', or other descriptive phrases.",
+            "examples": [],
+            "enabled": true,
+            "priority": 5
+          }
+        }
+      ],
+      "characterMeta": {
+        "characterId": "alice",
+        "color": "#db2777",
+        "aliases": [],
+        "info": {
+          "age": "7",
+          "description": "Curious, imaginative girl with a strong sense of justice. Speaks directly and questions everything she encounters.",
+          "addressingOthers": {
+            "Queen": "formal",
+            "Cheshire Cat": "familiar",
+            "Adults": "polite"
+          },
+          "voiceNotes": "Speaks in complete sentences; uses \"curiouser\" inventively; prone to digression when excited; rarely contracts words in thought"
+        }
+      }
+    },
+    {
+      "id": "cl-ch7-hatter",
+      "type": "character",
+      "name": "Hatter",
+      "emoji": "🎩",
+      "enabled": true,
+      "textVisible": true,
+      "colorVisible": true,
+      "locked": false,
+      "collapsed": false,
+      "sortOrder": 1,
+      "defaultPrompt": {
+        "systemInstruction": "The Hatter is an eccentric host of the mad tea-party who loves riddles. Trapped at perpetual 6 o'clock after quarreling with Time, he leads nonsensical conversations with absurd logic.",
+        "examples": [],
+        "enabled": true,
+        "priority": 5
+      },
+      "toneChips": [
+        {
+          "id": "tc-hatter-riddle",
+          "name": "Absurd Remark",
+          "toneValues": {
+            "directness": 0.7,
+            "warmth": 0.25,
+            "humor": 0.45,
+            "politeness": 0.2,
+            "formality": 0.3,
+            "certainty": 0.6,
+            "complexity": 0.4,
+            "intensity": 0.5
+          },
+          "description": "Posing nonsensical riddles or making absurd remarks.",
+          "color": "",
+          "brushPrompt": {
+            "systemInstruction": "",
+            "examples": [],
+            "enabled": false,
+            "priority": 5
+          }
+        },
+        {
+          "id": "tc-hatter-time",
+          "name": "Time Talk",
+          "toneValues": {
+            "directness": 0.7,
+            "warmth": 0.25,
+            "humor": 0.45,
+            "politeness": 0.2,
+            "formality": 0.3,
+            "certainty": 0.6,
+            "complexity": 0.4,
+            "intensity": 0.5
+          },
+          "description": "When speaking about time or his troubles with it.",
+          "color": "",
+          "brushPrompt": {
+            "systemInstruction": "",
+            "examples": [],
+            "enabled": false,
+            "priority": 5
+          }
+        }
+      ],
+      "stencilTerms": [
+        {
+          "id": "st-hatter",
+          "primaryTerm": "Hatter",
+          "variants": [],
+          "shape": "star",
+          "shapeColor": "#7c3aed",
+          "termPrompt": {
+            "systemInstruction": "Use 'Hatter' consistently.",
+            "examples": [],
+            "enabled": true,
+            "priority": 5
+          }
+        }
+      ],
+      "characterMeta": {
+        "characterId": "hatter",
+        "color": "#7c3aed",
+        "aliases": [],
+        "info": {
+          "age": "unknown (timeless)",
+          "description": "Eccentric, theatrical, and obsessed with tea-time. Jumps between topics without warning.",
+          "addressingOthers": {
+            "Alice": "overly familiar",
+            "March Hare": "conspiratorial",
+            "Dormouse": "dismissive"
+          },
+          "voiceNotes": "Interrupts own sentences; speaks in riddles and non-sequiturs; often shifts tense mid-sentence; uses em-dashes heavily"
+        }
+      }
+    },
+    {
+      "id": "cl-ch7-march-hare",
+      "type": "character",
+      "name": "March Hare",
+      "emoji": "🐰",
+      "enabled": true,
+      "textVisible": true,
+      "colorVisible": true,
+      "locked": false,
+      "collapsed": false,
+      "sortOrder": 2,
+      "defaultPrompt": {
+        "systemInstruction": "The March Hare is a participant in the mad tea-party. Equally mad as the Hatter, he engages in nonsensical arguments and is impudent toward guests.",
+        "examples": [],
+        "enabled": true,
+        "priority": 5
+      },
+      "toneChips": [
+        {
+          "id": "tc-hare-snark",
+          "name": "Snarky Retort",
+          "toneValues": {
+            "directness": 0.85,
+            "warmth": 0.2,
+            "humor": 0.3,
+            "politeness": 0.15,
+            "formality": 0.25,
+            "certainty": 0.9,
+            "complexity": 0.2,
+            "intensity": 0.6
+          },
+          "description": "Short, blunt, sarcastic remarks.",
+          "color": "",
+          "brushPrompt": {
+            "systemInstruction": "",
+            "examples": [],
+            "enabled": false,
+            "priority": 5
+          }
+        },
+        {
+          "id": "tc-hare-command",
+          "name": "Curt Command",
+          "toneValues": {
+            "directness": 0.9,
+            "warmth": 0.15,
+            "humor": 0.2,
+            "politeness": 0.1,
+            "formality": 0.2,
+            "certainty": 0.95,
+            "complexity": 0.15,
+            "intensity": 0.7
+          },
+          "description": "Giving orders or urging others.",
+          "color": "",
+          "brushPrompt": {
+            "systemInstruction": "",
+            "examples": [],
+            "enabled": false,
+            "priority": 5
+          }
+        }
+      ],
+      "stencilTerms": [
+        {
+          "id": "st-march-hare",
+          "primaryTerm": "March Hare",
+          "variants": [],
+          "shape": "star",
+          "shapeColor": "#7dd3fc",
+          "termPrompt": {
+            "systemInstruction": "Use 'March Hare' consistently.",
+            "examples": [],
+            "enabled": true,
+            "priority": 5
+          }
+        }
+      ],
+      "characterMeta": {
+        "characterId": "march_hare",
+        "color": "#7dd3fc",
+        "aliases": [],
+        "info": {
+          "age": "unknown",
+          "description": "Chaotically enthusiastic companion to the Hatter. Repeats and contradicts himself freely.",
+          "addressingOthers": {
+            "Hatter": "equal",
+            "Alice": "suspicious"
+          },
+          "voiceNotes": "Short, clipped sentences; avoids contractions; echoes others' words back as questions; sudden bursts of excitement"
+        }
+      }
+    },
+    {
+      "id": "cl-ch7-dormouse",
+      "type": "character",
+      "name": "Dormouse",
+      "emoji": "🐭",
+      "enabled": true,
+      "textVisible": true,
+      "colorVisible": true,
+      "locked": false,
+      "collapsed": false,
+      "sortOrder": 3,
+      "defaultPrompt": {
+        "systemInstruction": "The Dormouse is always sleepy and drowsy. Used as a cushion at the tea-party, he occasionally joins the conversation while half-asleep, mumbling nonsense.",
+        "examples": [],
+        "enabled": true,
+        "priority": 5
+      },
+      "toneChips": [
+        {
+          "id": "tc-dormouse-drowsy",
+          "name": "Drowsy Mumble",
+          "toneValues": {
+            "directness": 0.4,
+            "warmth": 0.5,
+            "humor": 0.2,
+            "politeness": 0.35,
+            "formality": 0.25,
+            "certainty": 0.3,
+            "complexity": 0.25,
+            "intensity": 0.25
+          },
+          "description": "Sleepy, mumbling speech.",
+          "color": "",
+          "brushPrompt": {
+            "systemInstruction": "",
+            "examples": [],
+            "enabled": false,
+            "priority": 5
+          }
+        }
+      ],
+      "stencilTerms": [
+        {
+          "id": "st-dormouse",
+          "primaryTerm": "Dormouse",
+          "variants": [],
+          "shape": "star",
+          "shapeColor": "#d97706",
+          "termPrompt": {
+            "systemInstruction": "Use 'Dormouse' consistently.",
+            "examples": [],
+            "enabled": true,
+            "priority": 5
+          }
+        }
+      ],
+      "characterMeta": {
+        "characterId": "dormouse",
+        "color": "#d97706",
+        "aliases": [],
+        "info": {
+          "age": "young",
+          "description": "Perpetually sleepy storyteller who mumbles half-finished tales.",
+          "addressingOthers": {},
+          "voiceNotes": "Trails off mid-sentence; very slow delivery; uses ellipses frequently; monotone unless startled"
+        }
+      }
+    },
+    {
+      "id": "cl-ch7-narrator",
+      "type": "narrator",
+      "name": "Narrator",
+      "emoji": "📖",
+      "enabled": true,
+      "textVisible": true,
+      "colorVisible": true,
+      "locked": false,
+      "collapsed": false,
+      "sortOrder": 4,
+      "defaultPrompt": {
+        "systemInstruction": "Third-person omniscient narrator with an objective, literary style. Describes actions and emotions of characters without passing judgment.",
+        "examples": [],
+        "enabled": true,
+        "priority": 5
+      },
+      "toneChips": [
+        {
+          "id": "tc-narr-calm",
+          "name": "Calm Scene Description",
+          "toneValues": {
+            "directness": 0.5,
+            "warmth": 0.45,
+            "humor": 0.25,
+            "politeness": 0.5,
+            "formality": 0.55,
+            "certainty": 0.65,
+            "complexity": 0.45,
+            "intensity": 0.3
+          },
+          "description": "Neutral, composed scene narration.",
+          "color": "",
+          "brushPrompt": {
+            "systemInstruction": "",
+            "examples": [],
+            "enabled": false,
+            "priority": 5
+          }
+        }
+      ],
+      "stencilTerms": [],
+      "characterMeta": {
+        "characterId": "narrator",
+        "color": "#6b7280",
+        "aliases": [],
+        "info": {
+          "description": "Omniscient, dry-witted narrator who observes Alice's journey with gentle irony.",
+          "addressingOthers": {},
+          "voiceNotes": "Third person; measured, literary tone; occasional dry asides; long, flowing sentences with subordinate clauses"
+        }
+      }
+    }
+  ]
+}
