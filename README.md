@@ -115,7 +115,7 @@ The prompts live in `lib/extraction-prompts.ts`, `lib/tone-rewrite-api.ts`, and 
 **Requirements:** Node.js 18 or later. An OpenAI API key is needed only for rewrites and for analyzing your own text.
 
 ```bash
-git clone https://github.com/hanaisreal/tonecanvas.git
+git clone https://github.com/hana-oh/tonecanvas.git
 cd tonecanvas
 npm install
 npm run dev
