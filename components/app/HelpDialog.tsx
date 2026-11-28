@@ -46,7 +46,7 @@ export const HelpDialog: React.FC = () => {
       </button>
       <Section title="Read the canvas">
         <p style={P}>
-          Each line gets a watercolor wash. Its color mixes the line's tone across seven dimensions
+          Each line of dialogue gets a watercolor wash. Its color mixes the line's tone across seven dimensions
           (cold–warm, serious–playful, calm–intense, indirect–direct, blunt–polite, casual–formal, hesitant–assertive),
           so a change in a character's voice shows up as a change in color.
         </p>

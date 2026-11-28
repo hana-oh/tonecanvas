@@ -14,7 +14,7 @@ const STEPS: TourStep[] = [
   {
     target: 'canvas',
     title: 'Your manuscript',
-    body: "Each line gets a watercolor wash that shows its tone, so a change in a character's voice shows up as a change in color. Dialogue lines show the speaker's icon on the left.",
+    body: "Each line of dialogue gets a watercolor wash that shows its tone, so a change in a character's voice shows up as a change in color. The speaker's icon sits on the left.",
   },
   {
     target: 'toolbar',
